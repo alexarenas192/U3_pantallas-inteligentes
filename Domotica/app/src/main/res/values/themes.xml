@@ -1,0 +1,13 @@
+<resources>
+    <!-- Usamos Theme.MaterialComponents para soportar MaterialButton y otros componentes modernos -->
+    <style name="Theme.Domotica" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Colores primarios -->
+        <item name="colorPrimary">#FFD700</item>
+        <item name="colorPrimaryVariant">#FFA000</item>
+        <item name="colorOnPrimary">#000000</item>
+        
+        <!-- Fondos oscuros -->
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
